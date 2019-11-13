@@ -6,7 +6,7 @@
 * postavljena svetlost
 
 
-## U sledecoj iteraciji:
+## U sledecoj nedelji:
 * doraditi svetlost
 * iscrtati staze
 * napraviti model star-destroyer-a
