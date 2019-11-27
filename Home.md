@@ -17,6 +17,9 @@
 
 ![xwing_model_image1](https://raw.githubusercontent.com/MATF-RG19/RG46-star-wars-space-battle/master/Screenshots/week1_xwing_model.png)
 
+***
+
+
 ## Druga nedelja:
 * napravljen model star-destroyer-a
 * uradjeno iscrtavanje staze
