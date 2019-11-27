@@ -13,9 +13,23 @@
 * potencijalno isprogramirati promenu staze
 
 
-![scene_image](https://raw.githubusercontent.com/MATF-RG19/RG46-star-wars-space-battle/master/Screenshots/week1_scene.png)
+![scene_image1](https://raw.githubusercontent.com/MATF-RG19/RG46-star-wars-space-battle/master/Screenshots/week1_scene.png)
 
-![xwing_model_image](https://raw.githubusercontent.com/MATF-RG19/RG46-star-wars-space-battle/master/Screenshots/week1_xwing_model.png)
+![xwing_model_image1](https://raw.githubusercontent.com/MATF-RG19/RG46-star-wars-space-battle/master/Screenshots/week1_xwing_model.png)
 
+## Druga nedelja:
+* napravljen model star-destroyer-a
+* uradjeno iscrtavanje staze
+* doradjena svetlost
+
+
+## U sledecoj nedelji:
+* ispogramirati promenu staze
+* jos doraditi svetlost
+
+
+![scene_image2](https://raw.githubusercontent.com/MATF-RG19/RG46-star-wars-space-battle/master/Screenshots/week2_scene.png)
+
+![stardestroyer_model_image](https://raw.githubusercontent.com/MATF-RG19/RG46-star-wars-space-battle/master/Screenshots/week2_star_destroyer_model.png)
 
 ***
