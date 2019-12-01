@@ -36,3 +36,16 @@
 ![stardestroyer_model_image](https://raw.githubusercontent.com/MATF-RG19/RG46-star-wars-space-battle/master/Screenshots/week2_star_destroyer_model.png)
 
 ***
+
+
+## Treca nedelja:
+* isprogramirana promena staze
+* doradjena svetlost postavljanjem normala poligonima
+
+## U sledecoj nedelji:
+* isprogramirati laser
+
+
+![lane_swap_gif](https://raw.githubusercontent.com/MATF-RG19/RG46-star-wars-space-battle/master/Screenshots/week3_lane_swap.gif)
+
+***
