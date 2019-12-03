@@ -49,3 +49,18 @@
 ![lane_swap_gif](https://raw.githubusercontent.com/MATF-RG19/RG46-star-wars-space-battle/master/Screenshots/week3_lane_swap.gif)
 
 ***
+
+
+## Cetvrta nedelja:
+* isprogramiran neprijateljski laser
+* isrogramiran reset igre
+* uradjena kolizija sa neprijateljskim laserom
+* dodat poraz
+
+## U sledecoj nedelji:
+* isprogramirati x-wing-ove lasere
+
+
+![enemy_laser_gif](https://raw.githubusercontent.com/MATF-RG19/RG46-star-wars-space-battle/master/Screenshots/week4_enemy_laser.gif)
+
+***
