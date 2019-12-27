@@ -64,3 +64,17 @@
 ![enemy_laser_gif](https://raw.githubusercontent.com/MATF-RG19/RG46-star-wars-space-battle/master/Screenshots/week4_enemy_laser.gif)
 
 ***
+
+## Peta nedelja:
+* isprogramirani x-wing laseri
+* uradjeno iscrtavanje health-bara
+* dodata pobeda
+
+## U sledecoj nedelji:
+* ubaciti teksture
+* uraditi pocetni i zavrsni ekran
+
+
+![ally_laser_gif](https://raw.githubusercontent.com/MATF-RG19/RG46-star-wars-space-battle/master/Screenshots/week5_ally_laser_and_hp.gif)
+
+***
