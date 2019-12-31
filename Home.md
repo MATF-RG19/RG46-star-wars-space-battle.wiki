@@ -78,3 +78,14 @@
 ![ally_laser_gif](https://raw.githubusercontent.com/MATF-RG19/RG46-star-wars-space-battle/master/Screenshots/week5_ally_laser_and_hp.gif)
 
 ***
+
+## Sesta nedelja:
+* ubacena teksture pozadine
+* uradjeni ekrani starta, pobede i poraza
+
+## Projekat zavrsen!
+
+
+![ally_laser_gif](https://raw.githubusercontent.com/MATF-RG19/RG46-star-wars-space-battle/master/Screenshots/week5_ally_laser_and_hp.gif)
+
+***
