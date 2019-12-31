@@ -86,6 +86,7 @@
 ## Projekat zavrsen!
 
 
-![ally_laser_gif](https://raw.githubusercontent.com/MATF-RG19/RG46-star-wars-space-battle/master/Screenshots/week5_ally_laser_and_hp.gif)
+![defeat_gif](https://raw.githubusercontent.com/MATF-RG19/RG46-star-wars-space-battle/master/Screenshots/week6_defeat.gif)
+![defeat_gif](https://raw.githubusercontent.com/MATF-RG19/RG46-star-wars-space-battle/master/Screenshots/week6_victory.gif)
 
 ***
